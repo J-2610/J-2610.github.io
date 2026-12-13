@@ -16,6 +16,7 @@ title: J-2610 个人主页
         <li style="margin:10px 0;"><a href="{{ site.baseurl }}/">关于我</a> — 自我介绍和技术栈</li>
         <li style="margin:10px 0;"><a href="{{ site.baseurl }}/projects/">项目列表</a> — 最近在做的事</li>
         <li style="margin:10px 0;"><a href="{{ site.baseurl }}/blog/">博客</a> — 文章归档</li>
+        <li style="margin:10px 0;"><a href="{{ site.baseurl }}/muse-invite/">Muse 邀请码 WZLD18</a> — 加入后 48 小时内兑现，双方各得 10 亿词元</li>
       </ul>
     </div>
 
