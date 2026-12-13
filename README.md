@@ -23,3 +23,7 @@ J-2610，一个喜欢折腾技术的人。
 
 - **AI 工作流实验**：基于大模型的自动化任务编排
 - **效率小工具**：几个日常使用的小脚本
+
+## Muse 邀请码
+
+- [Muse Invite Code WZLD18 — Get 1 Billion Tokens (Redeem Within 48 Hours)](/muse-invite/)：加入 Meta 个人 AI 智能体 Muse 后 48 小时内在设置里兑现邀请码 WZLD18，双方各得 10 亿词元，附完整兑现教程。
