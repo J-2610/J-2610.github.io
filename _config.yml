@@ -1,3 +1,8 @@
 theme: jekyll-theme-minimal
 title: J-2610 个人主页
 description: 项目更新与生活记录
+url: "https://062610.cc.cd"
+lang: zh-CN
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

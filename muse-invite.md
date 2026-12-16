@@ -2,7 +2,8 @@
 layout: default
 title: "Muse Invite Code WZLD18 — Get 1 Billion Tokens (Redeem Within 48 Hours)"
 permalink: /muse-invite/
-description: "Join Meta's personal AI agent Muse and redeem invite code WZLD18 in Settings within 48 hours of joining. Both sides receive 1 billion Muse tokens under the terms shown on the redemption screen."
+description: "Muse invite code WZLD18: join Meta's personal AI agent Muse and redeem WZLD18 in Settings within 48 hours of joining. Both sides receive 1 billion Muse tokens under the terms shown on the redemption screen. Step-by-step redeem guide in English and Chinese."
+lang: en
 ---
 
 # Muse Invite Code: WZLD18
@@ -87,3 +88,44 @@ No. An invitation does not give anyone access to your chats or your agent.
 Muse 是 Meta 的个人 AI 智能体：它有自己的电脑、记得你的事，能替你做多步骤的工作（查资料、写东西、做小工具、管文件和邮件、跟进长期任务），敏感操作前会先征求你批准。我用它做完了一部五集 AI 短剧，还做了仪表盘等小工具。
 
 常见问题：找不到兑现入口，多半是已超过加入后 48 小时；每个账号只能兑现一个码；兑现页会显示实际条款，以它为准。
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I redeem the Muse invite code WZLD18?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Copy the code WZLD18 first, then join Muse at muse.ai/join. Within 48 hours of creating your account, open Settings > Redeem token in the app (or Settings > General > Usage > Redeem invite code on the web), enter WZLD18 exactly as shown, and confirm. The redemption screen shows the actual offer terms."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long do I have to redeem a Muse invite code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The 48-hour window starts when you create your Muse account, not when you find a code. Get the code first, then sign up, and redeem the same day you join."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why can't I find the redeem option in Muse?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On mobile the redeem option only exists for the first 48 hours after you join. If the row is gone, the window has most likely closed; on the web a missing entry can also mean the account has already redeemed a code."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I redeem more than one Muse invite code?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One code per account. If you plan to redeem WZLD18, do it the same day you join while uses remain."
+      }
+    }
+  ]
+}
+</script>
